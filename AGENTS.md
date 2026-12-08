@@ -10,16 +10,16 @@ This folder is the org container for the `code198x` GitHub organisation. It is n
 
 Family principles govern cross-project work. Code198x specifications apply the current charter; previous reasoning remains in Git history. Cite original hardware sources precisely rather than treating curriculum prose as hardware authority.
 
-## Current launch context
+## Current state
 
-October 2026 is the public launch target. The launch surface is the four core platforms, each with a complete on-ramp at the current Definition of Done bar:
+Code198x is live. It launched with four core platforms, each with a complete on-ramp:
 
 - ZX Spectrum
 - Commodore 64
 - Commodore Amiga
 - Nintendo Entertainment System
 
-Current shipped/planned state lives in the website catalogues, authored lessons, samples and Git. October is planning context, not a claim of completion. The first Spectrum BASIC rewrite is complete and published; a second, to the raised BASIC bar, was agreed on 1 December 2026. BASIC and assembly are independent entry points. Current progression work follows `docs/work.md`; the separate Spectrum assembly rewrite continues. New game sequences remain proposals until agreed. BASIC games aim at the best pure-BASIC games of the mid-to-late 1980s, with machine-code helpers only where a later game's brief agrees to teach them; the bar was raised from the early releases (1982 to 1983) on 1 December 2026.
+Current shipped/planned state lives in the website catalogues, authored lessons, samples and Git. The first Spectrum BASIC rewrite is complete and published; a second, to the raised BASIC bar, was agreed on 1 December 2026. BASIC and assembly are independent entry points. Current progression work follows `docs/work.md`; the separate Spectrum assembly rewrite continues. New game sequences remain proposals until agreed. BASIC games aim at the best pure-BASIC games of the mid-to-late 1980s, with machine-code helpers only where a later game's brief agrees to teach them; the bar was raised from the early releases (1982 to 1983) on 1 December 2026.
 
 ## Working rules
 
