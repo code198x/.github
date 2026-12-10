@@ -51,7 +51,7 @@ Current shipped/planned state lives in the website catalogues, authored lessons,
 | Amiga | Asm198x native assembler, mastered by Build198x | bootable `.adf` |
 | NES | Asm198x native assembler | `.nes` |
 
-Capture work should use the current documented capture path for the target repo/platform. Cross-project migration rationale lives in [`../decisions/code198x-dev-tooling-migration.md`](../decisions/code198x-dev-tooling-migration.md).
+Capture work should use the current documented capture path for the target repo/platform. Cross-project migration rationale lives in the umbrella's decision *Code198x's dev workflow migrates onto Emu198x + Asm198x* (private; not part of this repository).
 
 ## Key docs
 
@@ -62,4 +62,4 @@ Capture work should use the current documented capture path for the target repo/
 - `docs/website.md` — website, sources, capture, validation and publishing workflow.
 - `docs/work.md` — current bounded tasks and component proposals.
 
-For cross-project work, start from the umbrella [`../README.md`](../README.md) and [`../docs/start-here.md`](../docs/start-here.md).
+For cross-project work, start from the umbrella's README and its start-here guide (private; not part of this repository).
